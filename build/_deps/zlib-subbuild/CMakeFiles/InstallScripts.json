@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/galllaxy/yandex-uploader/build/_deps/zlib-subbuild/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
